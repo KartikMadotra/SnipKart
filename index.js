@@ -138,7 +138,7 @@ app.get("/contact", (req, res) => {
   res.render("contact.ejs");
 });
 
-app.get("/account", (req, res) => {
+apxxx=> {
   res.render("acc.ejs");
 });
 
